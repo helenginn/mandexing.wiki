@@ -4,32 +4,4 @@ Mandexing allows you to manually index and modify parameters for X-ray beam/crys
 
 Mandexing is also potentially a good teaching tool for understanding the effects of detector distance, wavelength, unit cell parameters, crystal rotation and so on.
 
-Installation from scratch
-=================
-
-Installation works using the meson build system. Please install meson (including the ninja dependency) first.
-
-```dnf install meson```
-
-Clone the Mandexing repository and enter the directory.
-
-```
-git clone https://www.github.com/helenginn/mandexing.git
-cd mandexing
-```
-
-Configure meson and compile with ninja.
-
-```
-meson builddir
-cd builddir
-ninja
-```
-
-Now you will have an executable in `{...}/mandexing/builddir/mandexing`, which you may run as so:
-
-```
-./mandexing
-```
-
-Contact me if you need.
+You can [install from scratch](Installation from scratch).
