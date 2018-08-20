@@ -1,9 +1,12 @@
 Installation from scratch
 =================
 
-Installation works using the meson build system. Please install meson (including the ninja dependency) first.
+Mandexing has a few dependencies (including Qt5, Meson). Please install these dependencies first.
 
-```dnf install meson```
+```
+dnf install meson
+dnf install qt5-devel
+```
 
 Clone the Mandexing repository and enter the directory.
 
