@@ -4,4 +4,4 @@ Mandexing allows you to manually index and modify parameters for X-ray beam/crys
 
 Mandexing is also potentially a good teaching tool for understanding the effects of detector distance, wavelength, unit cell parameters, crystal rotation and so on.
 
-You can [install from scratch](Installation from scratch).
+You can [[install from scratch|Installation from scratch]].
