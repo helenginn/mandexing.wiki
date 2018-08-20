@@ -19,8 +19,7 @@ Configure meson and compile with ninja.
 
 ```
 meson builddir
-cd builddir
-ninja
+ninja -C builddir
 ```
 
 Now you will have an executable in `{...}/mandexing/builddir/mandexing`, which you may run as so:
