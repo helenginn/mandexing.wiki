@@ -1,11 +1,11 @@
 Installation from scratch
 =================
 
-Mandexing has a few dependencies (including Qt5, Meson). Please install these dependencies first.
+Mandexing has a few dependencies (including Qt5, Meson). Please install the following dependencies with your favourite package manager:
 
 ```
-dnf install meson
-dnf install qt5-devel
+meson
+qt5-devel
 ```
 
 Clone the Mandexing repository and enter the directory.
