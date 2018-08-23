@@ -22,12 +22,23 @@ git clone https://www.github.com/helenginn/mandexing.git
 cd mandexing
 ```
 
-Configure meson and compile with ninja.
+On Linux, configure meson and compile with ninja.
 
 ```
+# Linux only
 meson builddir
 ninja -C builddir
 ```
+
+On Mac with Xcode/clang, extra compiler flags should be passed to get c++11 functionality required for Qt5.
+
+```
+# Mac OS X only
+CXXFLAGS='-mmacosx-version-min=10.7 --std=c++0x -stdlib=libc++' meson builddir
+ninja -C builddir
+```
+
+On Windows, find a Linux machine.
 
 Now you will have an executable in `{...}/mandexing/builddir/mandexing`, which you may run as so:
 
