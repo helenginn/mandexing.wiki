@@ -15,6 +15,12 @@ meson
 qt3d5-dev
 ```
 
+On Mac OS X, using `brew`:
+
+```
+$ brew install libpng meson qt5
+```
+
 Clone the Mandexing repository and enter the directory.
 
 ```
