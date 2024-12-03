@@ -36,11 +36,11 @@ $ meson builddir
 $ ninja -C builddir
 ```
 
-On Mac with Xcode/clang, extra compiler flags should be passed to get c++11 functionality required for Qt5.
+On Mac (M-chip) with Xcode/clang, it is as follows:
 
 ```
 # Mac OS X only
-$ CXXFLAGS='-mmacosx-version-min=10.7 --std=c++0x -stdlib=libc++' meson builddir
+$ meson builddir
 $ ninja -C builddir
 ```
 
