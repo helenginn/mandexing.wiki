@@ -51,3 +51,8 @@ Now you will have an executable in `{...}/mandexing/builddir/mandexing`, which y
 ```
 $ ./mandexing
 ```
+
+Troubleshooting
+============
+
+If you are on a Mac M-chip and have ccp4-8.0 installed with automatic source, meson might pick up the wrong Qt libraries which are built for Intel instead. In this case please temporarily comment out the sourcing of ccp4 setup and try again.
