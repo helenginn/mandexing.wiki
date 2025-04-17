@@ -18,7 +18,7 @@ qt3d5-dev
 On Mac OS X, using `brew`:
 
 ```
-$ brew install libpng meson qt5
+$ brew install libpng meson qt6
 ```
 
 Clone the Mandexing repository and enter the directory.
@@ -28,20 +28,13 @@ $ git clone https://www.github.com/helenginn/mandexing.git
 $ cd mandexing
 ```
 
-On Linux, configure meson and compile with ninja.
+On both machines, configure meson and compile with ninja.
 
 ```
 # Linux only
 $ meson builddir
 $ ninja -C builddir
-```
-
-On Mac (M-chip) with Xcode/clang, it is as follows:
-
-```
-# Mac OS X only
-$ meson builddir
-$ ninja -C builddir
+$ ninja -C builddir install
 ```
 
 On Windows, find a Linux machine.
