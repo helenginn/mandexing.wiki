@@ -31,7 +31,7 @@ $ cd mandexing
 On both machines, configure meson and compile with ninja.
 
 ```
-# Linux only
+# Linux or Mac only
 $ meson builddir
 $ ninja -C builddir
 $ ninja -C builddir install
